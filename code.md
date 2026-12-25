@@ -2,7 +2,7 @@
 
 First-year engineering student at McMaster University, building mechanical design skills through personal and course CAD projects. This portfolio covers mechanisms, power transmission and enclosure design, modelled as assemblies in Autodesk Inventor.
 
-📧 [your.email@example.com] · 💼 [LinkedIn](https://www.linkedin.com/in/your-handle)
+📧 halderadreta@gmail.com · 💼 www.linkedin.com/in/adreta-halder-694688423
 
 ## Skills
 
