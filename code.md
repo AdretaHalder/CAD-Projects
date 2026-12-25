@@ -21,11 +21,11 @@ First-year engineering student at McMaster University, building mechanical desig
 
 ## 1. Two-Stage Spur Gearbox
 
-![Gearbox isometric view](01-gearbox/images/Screenshot%202026-12-25%20123632.png)
+![Gearbox isometric view](01-gearbox/Image/Screenshot%202026-12-25%20123648.png)
 
 | Front | Right | Top |
 |:---:|:---:|:---:|
-| ![Gearbox front view](01-gearbox/images/Screenshot%202026-12-25%20123632.png) | ![Gearbox right view](01-gearbox/images/Screenshot%202026-12-25%20123637.png) | ![Gearbox top view](01-gearbox/images/Screenshot%202026-12-25%20123642.png) |
+| ![Gearbox front view](01-gearbox/Image/Screenshot%202026-12-25%20123632.png) | ![Gearbox right view](01-gearbox/Image/Screenshot%202026-12-25%20123637.png) | ![Gearbox top view](01-gearbox/Image/Screenshot%202026-12-25%20123642.png) |
 
 - **Design intent:** Reduce speed and increase torque through a compound spur gear train on three parallel shafts.
 - **Key features:** Two gear stages, a shared intermediate shaft and a wider gear face on the second stage, where torque is higher.
