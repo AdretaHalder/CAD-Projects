@@ -7,7 +7,7 @@ First-year engineering student at McMaster University, building mechanical desig
 ## Skills
 
 - **CAD:** Autodesk Inventor (part and assembly modelling)
-- **Programming:** Python, MATLAB
+- **Programming:** Python, MATLAB, Arduino
 - **Design:** Mechanisms, gear trains, enclosures, design for manufacturing
 
 ## Projects
@@ -50,11 +50,11 @@ First-year engineering student at McMaster University, building mechanical desig
 
 ## 3. Bench Vise
 
-![Bench vise isometric view](03-bench-vise/images/Screenshot_2026-12-25_123349.png)
+![Bench vise isometric view](03-bench-vise/Image/Screenshot%202026-12-25%20123349.png)
 
 | Front | Right | Top |
 |:---:|:---:|:---:|
-| ![Bench vise front view](03-bench-vise/images/Screenshot_2026-12-25_123323.png) | ![Bench vise right view](03-bench-vise/images/Screenshot_2026-12-25_123336.png) | ![Bench vise top view](03-bench-vise/images/Screenshot_2026-12-25_123342.png) |
+| ![Bench vise front view](03-bench-vise/Image/Screenshot%202026-12-25%20123323.png) | ![Bench vise right view](03-bench-vise/Image/Screenshot%202026-12-25%20123336.png) | ![Bench vise top view](03-bench-vise/Image/Screenshot%202026-12-25%20123342.png) |
 
 - **Design intent:** Clamp a workpiece between parallel jaws, driven by a central screw and sliding T-handle.
 - **Key features:** Two guide rods to keep the moving jaw aligned, stepped jaws and a base with mounting holes.
@@ -66,13 +66,13 @@ First-year engineering student at McMaster University, building mechanical desig
 
 ## 4. Q-Arm / ENG 1P13 Project
 
-*McMaster course project · [Individual / team of __]*
+*McMaster course project · [team of 5]*
 
-![Q-Arm isometric view](04-Q-Arm/images/Screenshot%202026-12-25%20140013.png)
+![Q-Arm isometric view](04-Q-Arm/Image/Screenshot%202026-12-25%20140013.png)
 
 | Front | Right | Top |
 |:---:|:---:|:---:|
-| ![Q-Arm front view](04-Q-Arm/images/Screenshot%202026-12-25%20135956.png) | ![Q-Arm right view](04-Q-Arm/images/Screenshot%202026-12-25%20140002.png) | ![Q-Arm top view](04-Q-Arm/images/Screenshot%202026-12-25%20140007.png) |
+| ![Q-Arm front view](04-Q-Arm/Image/Screenshot%202026-12-25%20135956.png) | ![Q-Arm right view](04-Q-Arm/Image/Screenshot%202026-12-25%20140002.png) | ![Q-Arm top view](04-Q-Arm/Image/Screenshot%202026-12-25%20140007.png) |
 
 - **Design intent:** [The problem and requirements]
 - **My contribution:** [The parts and calculations you did]
