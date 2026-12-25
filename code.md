@@ -21,7 +21,7 @@ First-year engineering student at McMaster University, building mechanical desig
 
 ## 1. Two-Stage Spur Gearbox
 
-![Gearbox isometric view](01-gearbox/images/Screenshot%202026-12-25%20123648.png)
+![Gearbox isometric view](01-gearbox/images/Screenshot%202026-12-25%20123632.png)
 
 | Front | Right | Top |
 |:---:|:---:|:---:|
