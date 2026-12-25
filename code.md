@@ -1,4 +1,4 @@
-# [Your Name] | CAD Portfolio
+# Adreta Halder | CAD Portfolio
 
 First-year engineering student at McMaster University, building mechanical design skills through personal and course CAD projects. This portfolio covers mechanisms, power transmission and enclosure design, modelled as assemblies in Autodesk Inventor.
 
@@ -36,11 +36,11 @@ First-year engineering student at McMaster University, building mechanical desig
 
 ## 2. Hinged Vented Enclosure
 
-![Enclosure isometric view](02-enclosure/images/Screenshot_2026-12-25_123601.png)
+![Enclosure isometric view](02-enclosure/Image/Screenshot%202026-12-25%20123601.png)
 
 | Front | Right | Top |
 |:---:|:---:|:---:|
-| ![Enclosure front view](02-enclosure/images/Screenshot_2026-12-25_123543.png) | ![Enclosure right view](02-enclosure/images/Screenshot_2026-12-25_123550.png) | ![Enclosure top view](02-enclosure/images/Screenshot_2026-12-25_123556.png) |
+| ![Enclosure front view](02-enclosure/Image/Screenshot%202026-12-25%20123543.png) | ![Enclosure right view](02-enclosure/Image/Screenshot%202026-12-25%20123550.png) | ![Enclosure top view](02-enclosure/Image/Screenshot%202026-12-25%20123556.png) |
 
 - **Design intent:** House [what it holds] while allowing access through a hinged cover and airflow through side vents.
 - **Key features:** Five-segment knuckle hinge with a pin, slotted vents, rounded bends and a thin-walled body.
