@@ -29,7 +29,6 @@ First-year engineering student at McMaster University, building mechanical desig
 
 - **Design intent:** Reduce speed and increase torque through a compound spur gear train on three parallel shafts.
 - **Key features:** Two gear stages, a shared intermediate shaft and a wider gear face on the second stage, where torque is higher.
-- **Gear ratio:** [__:1] (teeth: [__] → [__], then [__] → [__])
 - **Proposed materials:** Steel shafts with acetal (POM) gears for light loads.
 - **Manufacturing considerations:** Gears can be hobbed, or 3D printed for a prototype. Meshing gears need matching module and pressure angle, plus suitable centre distance and backlash.
 - **Next steps:** Add a housing, bearings, and keys or set screws to locate the gears.
@@ -74,13 +73,13 @@ First-year engineering student at McMaster University, building mechanical desig
 |:---:|:---:|:---:|
 | ![Q-Arm front view](04-Q-Arm/Image/Screenshot%202026-12-25%20135956.png) | ![Q-Arm right view](04-Q-Arm/Image/Screenshot%202026-12-25%20140002.png) | ![Q-Arm top view](04-Q-Arm/Image/Screenshot%202026-12-25%20140007.png) |
 
-- **Design intent:** [The problem and requirements]
-- **My contribution:** [The parts and calculations you did]
-- **Gear ratio:** [__:1]
-- **Materials:** [Material and why]
-- **Manufacturing considerations:** [How it was or would be made]
-- **Results:** [Testing, simulation or what you'd improve]
-
+- **Design intent:** Grip objects such as a sponge or bottle using a single motor, with the gripper pointing downward and attached to the Q-Arm's end effector platform.
+- **Mechanism:** Two meshed spur gears turn the two arms in opposite directions, so the jaws open and close together.
+- **My contribution:** Modelled the gears and gripper arms in Autodesk Inventor and assembled them with the end effector platform.
+- **Gear ratio:** 1:1, keeping the motion of both arms symmetrical.
+- **Materials:** 3D-printed PLA, chosen for low weight and quick prototyping.
+- **Manufacturing considerations:** Print parts flat where possible, allow clearance at gear teeth and pivots, and match the platform's Ø3.4 mm holes on a 7 mm grid.
+- **Next steps:** Test grip strength on each object and add soft pads to the jaws to reduce slipping.
 ---
 
 ## Repository Structure
