@@ -41,7 +41,7 @@ First-year engineering student at McMaster University, building mechanical desig
 |:---:|:---:|:---:|
 | ![Enclosure front view](02-enclosure/Image/Screenshot%202026-12-25%20123543.png) | ![Enclosure right view](02-enclosure/Image/Screenshot%202026-12-25%20123550.png) | ![Enclosure top view](02-enclosure/Image/Screenshot%202026-12-25%20123556.png) |
 
-- **Design intent:** House [what it holds] while allowing access through a hinged cover and airflow through side vents.
+- **Design intent:** Provide a general-purpose protective enclosure with access through a hinged cover and airflow through side vents.
 - **Key features:** Five-segment knuckle hinge with a pin, slotted vents, rounded bends and a thin-walled body.
 - **Proposed materials:** Bent aluminum sheet, or PETG for a printed prototype.
 - **Manufacturing considerations:** A sheet metal version needs consistent thickness, suitable bend radii and a separately formed or attached hinge. A printed version needs hinge clearance and an orientation that limits supports.
